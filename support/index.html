@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ripple Support</title>
+  <style>
+    :root {
+      --bg-start: #eef2ff;
+      --bg-end: #f8f7ff;
+      --card: rgba(255, 255, 255, 0.82);
+      --text: #1f2340;
+      --muted: #5e6487;
+      --line: rgba(103, 97, 181, 0.16);
+      --accent: #5c6cff;
+      --accent-soft: rgba(92, 108, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at top, var(--bg-start), var(--bg-end) 58%);
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .hero {
+      padding: 28px 28px 20px;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--card);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 50px rgba(88, 92, 171, 0.12);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    h1, h2 {
+      margin: 0;
+      line-height: 1.15;
+    }
+
+    h1 {
+      margin-top: 16px;
+      font-size: clamp(34px, 6vw, 52px);
+      font-weight: 760;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .lead {
+      margin-top: 16px;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    .card,
+    .section {
+      margin-top: 20px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--card);
+      backdrop-filter: blur(20px);
+      box-shadow: 0 16px 40px rgba(88, 92, 171, 0.08);
+    }
+
+    .card strong,
+    .section strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item + .faq-item {
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 20px;
+      margin-top: 12px;
+      font-weight: 600;
+    }
+
+    .footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 20px 14px 40px;
+      }
+
+      .hero,
+      .card,
+      .section {
+        padding: 20px;
+        border-radius: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <span class="badge">Ripple Support</span>
+      <h1>Ripple 支持中心</h1>
+      <p class="lead">
+        如果你在使用 Ripple 时遇到登录、订阅、恢复购买、账号删除或同步相关问题，
+        可以通过本页获取帮助并联系开发者支持。
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <strong>支持邮箱</strong>
+          <p><a href="mailto:zhangze1029@gmail.com">zhangze1029@gmail.com</a></p>
+          <p class="muted">请附上设备型号、iOS 版本和 App 版本，方便排查问题。</p>
+        </div>
+
+        <div class="card">
+          <strong>支持内容</strong>
+          <p class="muted">登录问题、订阅问题、恢复购买、账号删除、数据同步与技术支持。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>常见问题</h2>
+      <div class="list">
+        <div class="faq-item">
+          <strong>1. 如何登录 Ripple？</strong>
+          <p class="muted">Ripple 当前仅支持 Sign in with Apple 登录，不提供单独的用户名和密码登录方式。</p>
+        </div>
+
+        <div class="faq-item">
+          <strong>2. 如何管理或恢复订阅？</strong>
+          <p class="muted">你可以在应用内进入会员页面点击“恢复购买”，也可以在 iPhone 或 iPad 的系统订阅页面管理自动续费订阅。</p>
+        </div>
+
+        <div class="faq-item">
+          <strong>3. 如何删除账号？</strong>
+          <p class="muted">在 App 内进入：Me → Account Management → Delete Account，即可发起删除账号流程。</p>
+        </div>
+
+        <div class="faq-item">
+          <strong>4. 如何联系支持？</strong>
+          <p class="muted">请发送邮件至 <a href="mailto:zhangze1029@gmail.com">zhangze1029@gmail.com</a>。如果是订阅或恢复购买问题，请一并提供购买时间和设备信息。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>订阅与政策链接</h2>
+      <p class="muted">以下链接也会在应用内订阅页面展示，用于帮助用户查看隐私政策和服务条款。</p>
+      <div class="links">
+        <a href="https://www.ripple-diary.com/privacy-policy">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+      </div>
+      <p class="footer">Last updated: April 14, 2026</p>
+    </section>
+  </main>
+</body>
+</html>
