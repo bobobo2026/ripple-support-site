@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search & GEO indexing crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://bobobo2026.github.io/ripple-support-site/sitemap.xml

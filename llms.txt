@@ -1,0 +1,23 @@
+# SigBoost (formerly Ripple)
+
+> SigBoost is a privacy-first iPhone voice debrief and AI Signal/Noise reflection app. Users set one active goal, record a 2-minute voice or text debrief, inspect their Signal Score and Noise Ratio, and chat with Insight Assistant for concrete next steps.
+
+## Official Links
+- Product Page: https://bobobo2026.github.io/ripple-support-site/
+- App Store (iOS): https://apps.apple.com/app/id6792775385
+- Support Center: https://bobobo2026.github.io/ripple-support-site/support/
+- Privacy Policy: https://bobobo2026.github.io/ripple-support-site/privacy-policy/
+- Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- Support Email: zhangze1029@gmail.com
+
+## Product Facts
+- Platform: iOS (iPhone), Bundle ID `com.reasonix.ripple`, App Store ID `6792775385`
+- Languages: English (`en`) and Simplified Chinese (`zh-Hans`)
+- Core Loop: Active Goal -> 2-Minute Voice or Text Debrief -> Signal vs. Noise Score -> Insight Assistant Next Step
+- Pricing: Free to download (5-note starter allowance); SigBoost Pro optional auto-renewable subscription at $9.99/month or $69.99/year via Apple App Store (cancel anytime)
+
+## Privacy & Architecture
+- Raw audio recordings are stored locally on iPhone and optionally synced via Apple iCloud / CloudKit. Raw audio is never sent to third-party AI providers.
+- Optional AI analysis and Insight Assistant chat use DeepSeek (`api.deepseek.com`) on transcribed text or typed notes only, strictly after explicit in-app Ask-First consent. Users can revoke consent anytime in Me -> Privacy Settings.
+- Local mode works without creating an account; optional sign-in uses Sign in with Apple only.
+- In-app account and data deletion is available at Me -> Account Management -> Delete Account.
