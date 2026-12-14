@@ -55,7 +55,7 @@
         "operatingSystem": "iOS",
         "applicationCategory": "ProductivityApplication",
         "applicationSubCategory": "Voice Journaling & Goal Reflection",
-        "softwareVersion": "1.1",
+        "softwareVersion": "1.1.1",
         "inLanguage": ["en", "zh-Hans"],
         "url": "https://bobobo2026.github.io/ripple-support-site/",
         "downloadUrl": "https://apps.apple.com/app/id6792775385",
@@ -153,7 +153,7 @@
             "name": "How much does SigBoost Pro cost and how do I cancel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "SigBoost is free to download with a starter note allowance. SigBoost Pro unlocks unlimited voice journaling and AI insights at $9.99/month or $69.99/year (about 42% savings annually). Subscriptions are billed and managed by Apple App Store and can be canceled anytime in iPhone Settings → Apple ID → Subscriptions."
+              "text": "SigBoost is free to download with 30 free voice or text debriefs. SigBoost Pro unlocks unlimited voice journaling and AI insights at $9.99/month or $69.99/year (about 42% savings annually). Subscriptions are billed and managed by Apple App Store and can be canceled anytime in iPhone Settings → Apple ID → Subscriptions."
             }
           },
           {
@@ -595,6 +595,144 @@
       font-size: 15px;
       color: var(--text-secondary);
       line-height: 1.58;
+    }
+
+    /* Concrete Sample Day: Signal vs. Noise */
+    .sample-panel {
+      margin-top: 28px;
+      padding: 32px;
+      border-radius: 26px;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(82, 232, 184, 0.10), transparent 46%),
+        linear-gradient(180deg, rgba(16, 23, 20, 0.94), rgba(11, 16, 14, 0.96));
+      border: 1px solid var(--border-mint);
+      box-shadow: var(--shadow-card);
+    }
+
+    .sample-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px 20px;
+      margin-bottom: 22px;
+    }
+
+    .sample-goal {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .sample-goal strong {
+      color: var(--mint);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 11.5px;
+      letter-spacing: 0.07em;
+    }
+
+    .sample-score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--mint-dim);
+      border: 1px solid var(--border-mint);
+      color: var(--mint-strong);
+      font-size: 14px;
+      font-weight: 720;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .sample-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .sample-row {
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      background: rgba(8, 12, 11, 0.72);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sample-row.signal {
+      border-color: rgba(82, 232, 184, 0.34);
+      background: linear-gradient(180deg, rgba(82, 232, 184, 0.075), rgba(8, 12, 11, 0.78));
+    }
+
+    .sample-row.noise {
+      border-color: rgba(240, 180, 90, 0.30);
+      background: linear-gradient(180deg, rgba(240, 180, 90, 0.07), rgba(8, 12, 11, 0.78));
+    }
+
+    .sample-row-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .sample-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 720;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .sample-row.signal .sample-badge {
+      background: var(--mint-dim);
+      color: var(--mint-strong);
+    }
+
+    .sample-row.noise .sample-badge {
+      background: var(--amber-dim);
+      color: var(--amber);
+    }
+
+    .sample-tag {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .sample-quote {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 640;
+      color: #FFFFFF;
+      line-height: 1.48;
+    }
+
+    .sample-why {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.52;
+    }
+
+    .sample-footnote {
+      margin: 18px 0 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+      text-align: center;
     }
 
     /* 5 Real Screens Showcase */
@@ -1112,6 +1250,7 @@
       }
 
       .steps-grid,
+      .sample-grid,
       .screens-row-top,
       .screens-row-bottom,
       .bilingual-grid {
@@ -1154,7 +1293,8 @@
         grid-template-columns: 1fr;
       }
 
-      .privacy-panel {
+      .privacy-panel,
+      .sample-panel {
         padding: 26px 20px;
       }
 
@@ -1303,6 +1443,41 @@
             <h3>Spot signal, cut noise, act next</h3>
             <p>Review your Signal Score, ask Insight Assistant what patterns keep pulling you off-track, and leave with one clear adjustment for tomorrow.</p>
           </article>
+        </div>
+
+        <!-- Concrete Sample Day Proof -->
+        <div class="sample-panel" aria-label="Concrete sample day Signal versus Noise breakdown">
+          <div class="sample-top">
+            <div class="sample-goal">
+              <strong>Sample Goal</strong>
+              <span>Ship v1.0 to the first 10 users</span>
+            </div>
+            <div class="sample-score-pill">Sample Day Result · 78% Signal Score</div>
+          </div>
+
+          <div class="sample-grid">
+            <div class="sample-row signal">
+              <div class="sample-row-head">
+                <span class="sample-badge">Signal</span>
+                <span class="sample-tag">Core Move</span>
+              </div>
+              <p class="sample-quote">“Finished the onboarding fix and messaged 3 beta users for real feedback.”</p>
+              <p class="sample-why">Directly advances your declared #1 goal instead of just staying busy.</p>
+            </div>
+
+            <div class="sample-row noise">
+              <div class="sample-row-head">
+                <span class="sample-badge">Noise</span>
+                <span class="sample-tag">Drift</span>
+              </div>
+              <p class="sample-quote">“Spent 90 minutes tweaking icons and scrolling product feeds.”</p>
+              <p class="sample-why">Felt productive in the moment, but didn't move the launch forward.</p>
+            </div>
+          </div>
+
+          <p class="sample-footnote">
+            Before asking you to trust a number, SigBoost shows what earned your score — blending real progress vs. drift against your one active goal.
+          </p>
         </div>
       </div>
     </section>
@@ -1521,7 +1696,7 @@
             <ul class="price-list">
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Starter note allowance (5 notes) to validate the debrief loop</span>
+                <span>30 free voice or text debriefs to build your nightly reflection habit</span>
               </li>
               <li>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
@@ -1642,7 +1817,7 @@
               <span class="faq-plus" aria-hidden="true">+</span>
             </summary>
             <div class="faq-answer">
-              SigBoost is free to download with a starter note allowance. SigBoost Pro unlocks unlimited voice journaling and AI insights at $9.99/month or $69.99/year (about 42% savings annually). Subscriptions are billed and managed by Apple App Store and can be canceled anytime in iPhone <strong>Settings → Apple ID → Subscriptions</strong>.
+              SigBoost is free to download with 30 free voice or text debriefs. SigBoost Pro unlocks unlimited voice journaling and AI insights at $9.99/month or $69.99/year (about 42% savings annually). Subscriptions are billed and managed by Apple App Store and can be canceled anytime in iPhone <strong>Settings → Apple ID → Subscriptions</strong>.
             </div>
           </details>
 

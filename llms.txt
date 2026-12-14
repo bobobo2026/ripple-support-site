@@ -14,7 +14,7 @@
 - Platform: iOS (iPhone), Bundle ID `com.reasonix.ripple`, App Store ID `6792775385`
 - Languages: English (`en`) and Simplified Chinese (`zh-Hans`)
 - Core Loop: Active Goal -> 2-Minute Voice or Text Debrief -> Signal vs. Noise Score -> Insight Assistant Next Step
-- Pricing: Free to download (5-note starter allowance); SigBoost Pro optional auto-renewable subscription at $9.99/month or $69.99/year via Apple App Store (cancel anytime)
+- Pricing: Free to download (30 free voice or text debriefs); SigBoost Pro optional auto-renewable subscription at $9.99/month or $69.99/year via Apple App Store (cancel anytime)
 
 ## Privacy & Architecture
 - Raw audio recordings are stored locally on iPhone and optionally synced via Apple iCloud / CloudKit. Raw audio is never sent to third-party AI providers.

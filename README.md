@@ -25,7 +25,7 @@
 - **Speak Freely, Zero Friction**: Record a 2-minute voice debrief at the end of the day with native iOS speech recognition.
 - **AI Signal vs. Noise Breakdown**: Separates high-leverage actions ("Signal") from distractions ("Noise"), highlights cognitive blind spots, and distills concrete next steps.
 - **Privacy-First Architecture**: Raw audio stays on your device and personal iCloud; no third-party ad SDKs.
-- **Global Availability**: Available across 174 global App Stores — v1.1 (Full English & Chinese bilingual experience) is now live on the App Store.
+- **Global Availability**: Available across 174 global App Stores — v1.1.1 (Full English & Chinese bilingual experience + 30 free voice debriefs) is now live on the App Store.
 
 ## Links
 
