@@ -4,7 +4,7 @@
 
 ## Official Links
 - Product Page: https://bobobo2026.github.io/ripple-support-site/
-- App Store (iOS): https://apps.apple.com/app/id6792775385
+- App Store (iOS): https://apps.apple.com/app/id6792775385?ct=sigboost_landing&mt=8
 - Support Center: https://bobobo2026.github.io/ripple-support-site/support/
 - Privacy Policy: https://bobobo2026.github.io/ripple-support-site/privacy-policy/
 - Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

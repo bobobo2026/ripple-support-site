@@ -4,13 +4,13 @@
 
 ### Turn a 2-Minute Voice Note into Signal vs. Noise · Privacy-First AI Voice Journal for iPhone
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/id6792775385)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-Download-000000?logo=apple&logoColor=white)](https://apps.apple.com/app/id6792775385?ct=sigboost_landing&mt=8)
 [![Live Landing Page](https://img.shields.io/badge/Official%20Site-Live-10B981)](https://bobobo2026.github.io/ripple-support-site/)
 [![Privacy](https://img.shields.io/badge/Audio-On--Device%20%26%20iCloud-0F766E)](https://bobobo2026.github.io/ripple-support-site/privacy-policy/)
-[![Platform](https://img.shields.io/badge/iOS-SwiftUI%20Native-111827)](https://apps.apple.com/app/id6792775385)
+[![Platform](https://img.shields.io/badge/iOS-SwiftUI%20Native-111827)](https://apps.apple.com/app/id6792775385?ct=sigboost_landing&mt=8)
 
 <p>
-  <a href="https://apps.apple.com/app/id6792775385">
+  <a href="https://apps.apple.com/app/id6792775385?ct=sigboost_landing&mt=8">
     <img src="assets/og-card.png" alt="SigBoost — Turn a 2-minute voice note into Signal vs. Noise" width="90%" />
   </a>
 </p>
@@ -29,7 +29,7 @@
 
 ## Links
 
-- **App Store (iPhone)**: https://apps.apple.com/app/id6792775385
+- **App Store (iPhone)**: https://apps.apple.com/app/id6792775385?ct=sigboost_landing&mt=8
 - **Official Website**: https://bobobo2026.github.io/ripple-support-site/
 - **Privacy Policy**: https://bobobo2026.github.io/ripple-support-site/privacy-policy/
 - **Support**: https://bobobo2026.github.io/ripple-support-site/support/
